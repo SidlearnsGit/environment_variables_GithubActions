@@ -10,8 +10,8 @@ jobs:
   test:
     env: 
       MONGODB_CLUSTER_ADDRESS: mymongocluster.wtrsq33.mongodb.net
-      MONGODB_USERNAME: nadhannagarusridhar_db_user
-      MONGODB_PASSWORD: H2eJtMOcd603XOaC
+      MONGODB_USERNAME: ${{secrets.MONGODBUSERNAME}
+      MONGODB_PASSWORD: ${{secrets.MONGODBPASSWORD}}
       PORT: 8080
     runs-on: ubuntu-latest
     steps:
